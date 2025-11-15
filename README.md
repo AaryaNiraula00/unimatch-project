@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UniMatch - Student Organization Matching Platform
 
-## Getting Started
+A web application that helps UT Dallas students discover and connect with campus organizations that match their interests and preferences.
 
-First, run the development server:
+## 🎯 Project Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+UniMatch uses AI-powered recommendations to match students with student organizations based on their academic interests, social preferences, and availability.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Home Page**: Landing page with organization showcase
+- **Personality Quiz**: 5-question quiz to understand student preferences
+  - Multi-select questions for academic interests and specific interests
+  - Single-select for focus type, size preference, and meeting times
+- **AI Recommendations**: OpenAI-powered matching system that analyzes quiz responses
+- **Discover Page**: Browse all available campus organizations
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+- **Frontend**: Next.js 14, React, TypeScript
+- **Styling**: Tailwind CSS
+- **AI Integration**: OpenAI API (GPT-4o-mini)
+- **Backend**: Next.js API Routes
 
-To learn more about Next.js, take a look at the following resources:
+## 📊 Organizations Data
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The project includes data for 10 UT Dallas student organizations:
+- 180 Degrees Consulting
+- Aaja Nachle
+- 200 percent
+- SUAAB
+- AIAA UTD Chapter
+- Accessible Prosthetics Initiative
+- Arab Student Association
+- Advancements in Modern Medicine (AMED)
+- Amazon Web Services UTD Student Club
+- Anim3
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎓 Course Project
 
-## Deploy on Vercel
+This project was developed as part of CS 1200 at UT Dallas.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**My Responsibilities:**
+- Home page design and implementation
+- Personality quiz with multi-select functionality
+- AI recommendations system using OpenAI API
+- Discover page for browsing all organizations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 Author
+
+Aarya Niraula - UT Dallas
